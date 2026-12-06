@@ -5,6 +5,7 @@
 -->
 ## 🛠️ Things I Build
 
+- 🥚 [**Eieruhr**](https://eieruhr.org/) – Physics-based egg timer that works out the perfect boiling time for every egg
 - 👻 [**Planchette**](https://github.com/marcello-a/Planchette) – Run many AI coding agents at once and always know which one needs you
 - 🖼️ [**Wallart Configurator**](https://www.myposter.de/configurator-photo-frame/) – Configurator for custom photo frame wall art
 - 🔊 [**Schedule Your Zones**](https://scheduleyourzones.com/) – Automatic scheduling audio for multi-zone amplifiers
