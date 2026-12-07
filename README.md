@@ -26,7 +26,7 @@
 
 Most of what I build is free. If one of my tools saved you some time, you can buy me a coffee on Ko-fi:
 
-[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/boneslab)
+<a href="https://ko-fi.com/boneslab"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" height="40" alt="Buy me a coffee at ko-fi.com"></a>
 
 
 <!--
