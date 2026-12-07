@@ -22,6 +22,12 @@
 - ✨ Turning ideas into **elegant software**  
 - 🤝 Working with **people who care**
 
+## ☕ Support my work
+
+Most of what I build is free. If one of my tools saved you some time, you can buy me a coffee on Ko-fi:
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/boneslab)
+
 
 <!--
 **marcello-a/marcello-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
